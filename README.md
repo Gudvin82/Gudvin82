@@ -2,7 +2,7 @@
 
 # Анатолий Малышев — AI consultant & builder
 
-### Прикладные AI-системы · Операционное управление · Продукты · Автоматизация
+### Прикладные AI-системы · Операционное управление · Продукты · Автор книг
 
 Я создаю AI-продукты и системы автоматизации, которые встраиваются в реальные
 бизнес-процессы: помогают принимать решения, сокращают ручную работу, повышают
@@ -50,6 +50,7 @@
 | **1000+ сотрудников** | Опыт управления крупными операционными блоками и кросс-функциональными командами |
 | **25+ городов** | Построение и масштабирование распределённой партнёрской сети |
 | **30+ LLM-решений** | AI-ассистенты, агенты, RAG, voice AI, Telegram-боты, Mini Apps, виджеты и BI-дашборды |
+| **7 авторских направлений** | Более 20 книжных проектов — от психологической прозы и городского фэнтези до нон-фикшна и детского edutainment |
 | **30–50%** | Сокращение ручной операционной работы в отдельных проектах |
 | **С 1–2 недель до 1–3 дней** | Сокращение срока подготовки ключевой управленческой отчётности в типовых проектах |
 | **15–25%** | Ориентировочное сокращение простоев в крупной операционной системе после оптимизации процессов и контроля |
@@ -120,7 +121,52 @@
 - тесты, smoke-checks, CI/CD gates и критерии готовности;
 - измеримый результат и evidence trail: отчёты, кейсы, changelog и snapshots.
 
-## Избранные проекты
+## Автор книг и создатель книжных вселенных
+
+Помимо технологий и управления, я пишу художественные и нон-фикшн книги.
+В моём авторском портфеле — **семь направлений и более двадцати книжных
+проектов**. Их объединяет одна тема: как человек меняется под давлением жизни,
+семьи, денег, власти, технологий и собственных внутренних сценариев.
+
+Я соединяю в книгах системное мышление руководителя, наблюдения за людьми,
+психологию, иронию и умение объяснять сложное через историю. Поэтому даже
+художественные циклы часто работают как книги-тренажёры: читатель не только
+следит за героями, но и узнаёт собственные выборы, страхи и способы действия.
+
+### Авторские циклы
+
+- **«Хроники Валеры»** — семейная сага из семи книг и мета-романа.
+  Психологический реализм, драмеди и мужская проза о трансформации человека,
+  семье, бизнесе, падениях, взрослении и поиске внутренней опоры.
+- **«Теория близости»** — камерная психологическая проза и мозаика судеб.
+  Пять книг о сепарации, семейных сценариях, убеждениях, травме, близости и
+  праве жить собственную жизнь.
+- **«Департамент кармы»** — трилогия на стыке городского фэнтези, социальной
+  сатиры и метафизического детектива. Небесная бюрократия, KPI, системные сбои
+  реальности и чёрный юмор.
+- **«Терапия невозможного»** — психологический стендап и интеллектуальная
+  фантасмагория, где исторические личности разбирают проблемы XXI века.
+- **«Академия героев»** — серия книг-тренажёров soft skills для детей и
+  подростков 7–18 лет в жанре edutainment и ЛитРПГ: эмоции, деньги, обучение,
+  лидерство, отношения и выход во взрослую жизнь.
+- **«Проект Обнуление»** — психологический триллер, социальная антиутопия и
+  «королевская битва» о страхе, социальных масках и выживании группы.
+- **Нон-фикшн и специальные проекты** — книги об управлении собственной
+  жизнью, мужской психологии и внутренних кризисах, а также лёгкая
+  кинематографичная проза.
+
+### Жанры
+
+`психологический реализм` · `семейная сага` · `драмеди` · `мужская проза` ·
+`психологическая драма` · `городское фэнтези` · `метафизический детектив` ·
+`социальная сатира` · `психологический триллер` · `социальная антиутопия` ·
+`интеллектуальная фантасмагория` · `edutainment` · `ЛитРПГ` · `нон-фикшн` ·
+`ромком`
+
+> Для меня книги и AI-продукты — продолжение одного подхода: увидеть систему,
+> понять человека внутри неё и создать маршрут трансформации.
+
+## Избранные AI- и технологические проекты
 
 | Проект | Назначение | Что можно оценить |
 |---|---|---|
@@ -170,7 +216,7 @@ Telegram Bot API, Mini Apps, AI-виджеты и клиентские инте�
 
 ## Anatoly Malyshev — AI consultant & builder
 
-### Applied AI Systems · Operations · Product Leadership · Automation
+### Applied AI Systems · Operations · Product Leadership · Author
 
 I design and build AI products that work inside real business processes. They
 support decisions, reduce manual operations, improve management visibility and
@@ -209,6 +255,7 @@ result into production.
 | **1,000+ employees** | Leadership experience across large operational units and cross-functional teams |
 | **25+ cities** | Built and scaled a distributed partner network |
 | **30+ LLM solutions** | AI assistants, agents, RAG, voice AI, Telegram bots, Mini Apps, widgets and BI dashboards |
+| **7 creative directions** | 20+ book projects spanning psychological fiction, urban fantasy, nonfiction and children's edutainment |
 | **30–50%** | Manual operational work reduced in selected projects |
 | **From 1–2 weeks to 1–3 days** | Management reporting cycle reduced in typical projects |
 | **15–25%** | Estimated reduction in downtime within a large operational system after process and control improvements |
@@ -277,7 +324,52 @@ Every project should have:
 - tests, smoke checks, CI/CD gates and readiness criteria;
 - an evidence trail: reports, cases, changelog and proof snapshots.
 
-## Selected work
+## Author and creator of fictional universes
+
+Alongside technology and operations, I write fiction and nonfiction. My
+creative portfolio includes **seven distinct directions and more than twenty
+book projects**. A common question connects them all: how does a person change
+under the pressure of life, family, money, power, technology and their own
+internal patterns?
+
+My writing combines systems thinking, psychology, close observation of people,
+irony and the ability to explain complex ideas through story. Many of the books
+work as narrative training grounds: readers follow the characters while also
+recognizing their own choices, fears and ways of acting.
+
+### Book series and creative directions
+
+- **The Valera Chronicles** — a seven-book family saga with a meta-novel;
+  psychological realism, dramedy and men's fiction about transformation,
+  family, business, failure, maturity and inner strength.
+- **The Theory of Closeness** — five works of intimate psychological fiction
+  about separation, inherited family patterns, beliefs, trauma and intimacy.
+- **The Department of Karma** — an urban-fantasy and metaphysical-detective
+  trilogy with social satire, heavenly bureaucracy, KPIs and systemic bugs in
+  reality.
+- **Therapy of the Impossible** — psychological stand-up and intellectual
+  phantasmagoria confronting historical personalities with the problems of the
+  twenty-first century.
+- **Academy of Heroes** — edutainment and LitRPG-inspired soft-skills books for
+  readers aged 7–18, covering emotions, money, learning, leadership,
+  relationships and the transition into adult life.
+- **Project Reset** — a psychological thriller and social dystopia about fear,
+  social masks, group dynamics and survival.
+- **Nonfiction and special projects** — books about self-leadership, men's
+  psychology and personal crises, together with lighter cinematic fiction.
+
+### Genres
+
+`psychological realism` · `family saga` · `dramedy` · `men's fiction` ·
+`psychological drama` · `urban fantasy` · `metaphysical detective` ·
+`social satire` · `psychological thriller` · `social dystopia` ·
+`intellectual phantasmagoria` · `edutainment` · `LitRPG` · `nonfiction` ·
+`romantic comedy`
+
+> To me, books and AI products are expressions of the same approach: see the
+> system, understand the person inside it and design a path for transformation.
+
+## Selected AI and technology work
 
 - [AI Accountant](https://github.com/Gudvin82/ai-buhgalter-commercial-public)
   — AI-assisted operations platform for accounting outsourcing.
